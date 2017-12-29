@@ -1,1 +1,1 @@
-Welcome to the Wiki! Not much here other than color codes.
+Welcome to the Wiki! This page is kind of useless.
