@@ -1,4 +1,4 @@
-# Color Codes
+# Color Vectors
 
 ## Acrylic
 
